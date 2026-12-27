@@ -2,6 +2,10 @@
 
 A basic calculator built with plain HTML, CSS and JavaScript.
 
+![Preview of the Calculator app](./preview.png)
+
+**Live demo:** [theiliya.github.io/calculator](https://theiliya.github.io/calculator/)
+
 ## Features
 
 - Addition, subtraction, multiplication and division
@@ -22,3 +26,7 @@ Open `index.html` in any modern browser. There is nothing to install.
 - Separating calculator logic from DOM updates
 - Event delegation for buttons and `keydown` events for the keyboard
 - Handling edge cases like division by zero and repeated operators
+
+## License
+
+MIT
