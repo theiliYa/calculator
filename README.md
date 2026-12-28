@@ -2,8 +2,6 @@
 
 A basic calculator built with plain HTML, CSS and JavaScript.
 
-![Preview of the Calculator app](./preview.png)
-
 **Live demo:** [theiliya.github.io/calculator](https://theiliya.github.io/calculator/)
 
 ## Features
