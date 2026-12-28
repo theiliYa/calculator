@@ -15,6 +15,7 @@ A basic calculator built with plain HTML, CSS and JavaScript.
 - Chained calculations (for example `2 + 3 × 4` works left to right, like a pocket calculator)
 - Clear (`AC`), delete last digit (`⌫`) and `%`
 - Shows `Error` on division by zero
+- Click the result to copy it (also works with `Enter` or `Space` when the display is focused)
 - Full keyboard support: digits, `.`, `+ - * /`, `Enter` or `=`, `Backspace`, `Esc` or `C`, `%`
 - Rounds floating point noise (for example `0.1 + 0.2` shows `0.3`)
 
