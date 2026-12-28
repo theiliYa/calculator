@@ -4,10 +4,10 @@ const operatorButtons = document.querySelectorAll(".op");
 
 const MAX_DIGITS = 12;
 
-let current = "0"; // the number shown on the display, as a string
-let previous = null; // the stored left-hand number
-let operator = null; // "+", "-", "*", "/"
-let overwrite = true; // true when the next digit should start a new number
+let current = "0";
+let previous = null;
+let operator = null;
+let overwrite = true;
 
 function render() {
   display.textContent = current;
@@ -43,7 +43,6 @@ function compute(a, op, b) {
 
 function formatResult(value) {
   if (!Number.isFinite(value)) return "Error";
-  // toPrecision avoids floating point noise like 0.1 + 0.2 = 0.30000000000000004
   return String(Number(value.toPrecision(12)));
 }
 
