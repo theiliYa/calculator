@@ -140,6 +140,45 @@ function equals() {
   render();
 }
 
+let copyFeedbackTimer = null;
+
+async function copyResult() {
+  if (current === "Error") return;
+
+  const text = display.textContent;
+
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const area = document.createElement("textarea");
+    area.value = text;
+    area.setAttribute("readonly", "");
+    area.style.position = "fixed";
+    area.style.opacity = "0";
+    document.body.appendChild(area);
+    area.select();
+    document.execCommand("copy");
+    area.remove();
+  }
+
+  display.textContent = "Copied!";
+  display.classList.add("copied");
+  clearTimeout(copyFeedbackTimer);
+  copyFeedbackTimer = setTimeout(() => {
+    display.classList.remove("copied");
+    render();
+  }, 800);
+}
+
+display.addEventListener("click", copyResult);
+display.addEventListener("keydown", (event) => {
+  if (event.key === "Enter" || event.key === " ") {
+    event.preventDefault();
+    event.stopPropagation();
+    copyResult();
+  }
+});
+
 keys.addEventListener("click", (event) => {
   const button = event.target.closest("button");
   if (!button) return;
