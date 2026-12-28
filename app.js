@@ -96,6 +96,12 @@ function percent() {
   render();
 }
 
+function toggleSign() {
+  if (current === "Error" || current === "0") return;
+  current = current.startsWith("-") ? current.slice(1) : "-" + current;
+  render();
+}
+
 function chooseOperator(nextOperator) {
   if (current === "Error") return;
 
@@ -151,6 +157,8 @@ keys.addEventListener("click", (event) => {
       deleteLast();
     } else if (action === "percent") {
       percent();
+    } else if (action === "sign") {
+      toggleSign();
     } else if (action === "decimal") {
       inputDecimal();
     } else if (action === "equals") {

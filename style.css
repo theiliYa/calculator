@@ -115,7 +115,3 @@ body {
 .key.equals:hover {
   background: var(--accent-dark);
 }
-
-.key.zero {
-  grid-column: span 2;
-}

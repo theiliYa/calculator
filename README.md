@@ -9,7 +9,9 @@ A basic calculator built with plain HTML, CSS and JavaScript.
 ## Features
 
 - Addition, subtraction, multiplication and division
-- Decimal numbers, percent and sign-free input
+- Decimal numbers and percent
+- Toggle the sign of the current number with `±`
+- Negative results and negative operands
 - Chained calculations (for example `2 + 3 × 4` works left to right, like a pocket calculator)
 - Clear (`AC`), delete last digit (`⌫`) and `%`
 - Shows `Error` on division by zero
